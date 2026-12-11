@@ -1,0 +1,28 @@
+[
+  {
+    "idUser": 1,
+    "nombre": "Valeria Mendoza",
+    "telefono": "+51 987 654 321",
+    "fotoPerfil": "https://ejemplo.com/fotos/valeria.jpg",
+    "esRefugio": false,
+    "ubicacion": "Miraflores, Lima",
+    "AuthUser": {
+      "idAuthUser": 101,
+      "email": "valeria.mendoza@ejemplo.com",
+      "pass": "123456"
+    }
+  },
+  {
+    "idUser": 2,
+    "nombre": "Refugio Patitas Felices",
+    "telefono": "+51 994 112 233",
+    "fotoPerfil": null,
+    "esRefugio": true,
+    "ubicacion": "Barranco, Lima",
+    "AuthUser": {
+      "idAuthUser": 102,
+      "email": "contacto@patitasfelices.org",
+      "pass": "admin123"
+    }
+  }
+]
